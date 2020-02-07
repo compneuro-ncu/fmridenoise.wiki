@@ -1,4 +1,4 @@
-For consistency, we ask all contributors to document their code using docstrings Google style.
+For consistency, we ask all contributors to document their code using docstrings Google style. 
 
 Example function:
 
