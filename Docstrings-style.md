@@ -2,7 +2,8 @@ For consistency, we ask all contributors to document their code using docstrings
 
 Example function:
 
-`def func(arg1, arg2):
+`
+def func(arg1, arg2):
     """Summary line.
 
     Extended description of function.
