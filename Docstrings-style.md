@@ -2,7 +2,7 @@ For consistency, we ask all contributors to document their code using docstrings
 
 Example function:
 
-`
+```python
 def func(arg1, arg2):
     """Summary line.
 
@@ -16,4 +16,5 @@ def func(arg1, arg2):
         bool: Description of return value
 
     """
-    return True`
+    return True
+```
